@@ -1,6 +1,5 @@
 # Olá, sou o Lucas Menezes👋
-***Cientista e Engenheiro de Dados***
-**Estatístico** (UnB) · MBA em Data Science e IA (TripleTen) · Brasília, DF
+***Cientista e Engenheiro de Dados***  |   **Estatístico** (UnB) · MBA em Data Science e IA (TripleTen) · Brasília, DF
 
 Comecei em estágio de TI/PMO e processos e atuo com Dados desde 2020. Hoje, na **MetaLink Digital**, construo pipelines, dashboards e modelos que ajudam diretores a tomar decisões nos setores de energia, infraestrutura, governo e saúde. O que mais gosto de fazer é transformar problemas ambíguos em soluções que o negócio de fato usa.
 
