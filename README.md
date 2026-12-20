@@ -1,6 +1,6 @@
-# Olá, sou o Lucas 👋
-
-**Cientista de Dados e Estatístico** (UnB) · MBA em Data Science e IA (TripleTen) · Brasília, DF
+# Olá, sou o Lucas Menezes👋
+## Cientista e Engenheiro de Dados
+** Estatístico** (UnB) · MBA em Data Science e IA (TripleTen) · Brasília, DF
 
 Comecei em estágio de TI/PMO e processos e atuo com Dados desde 2020. Hoje, na **MetaLink Digital**, construo pipelines, dashboards e modelos que ajudam diretores a tomar decisões nos setores de energia, infraestrutura, governo e saúde. O que mais gosto de fazer é transformar problemas ambíguos em soluções que o negócio de fato usa.
 
@@ -35,8 +35,7 @@ Estudo acadêmico com base histórica pública (UCI, ~100 mil internações). O 
 
 ## 📫 Contato
 
-[LinkedIn](https://www.linkedin.com/in/olucasmnzs) · lucca-menezes@hotmail.com
-[Portfolio](https://lucas-menezes.netlify.app/) 
+[LinkedIn](https://www.linkedin.com/in/olucasmnzs) · lucca-menezes@hotmail.com · [Portfolio](https://lucas-menezes.netlify.app/) 
 ---
 
 <!--
