@@ -24,7 +24,7 @@ Estudo acadêmico com base histórica pública (UCI, ~100 mil internações). O 
 | Projeto | O que é | Stack |
 |---|---|---|
 | [tcc-R-code](https://github.com/lucasmnzs/tcc-R-code) | TCC em Estatística: SVM para detecção de câncer de mama | R, R Markdown |
-| [Projects_MBA](https://github.com/lucasmnzs/Projects_MBA) | Projetos do MBA: análises exploratórias, testes estatísticos e web app de dashboard | Python, pandas, Streamlit |
+| [Projects_MBA](https://github.com/lucasmnzs/Projects_MBA) | Projetos do MBA: análises exploratórias, testes estatísticos, web apps, regressoes, agrupamentos, classificações e até redes neurais | Python, pandas, Streamlit |
 
 ## 🛠️ Stack
 
@@ -36,7 +36,7 @@ Estudo acadêmico com base histórica pública (UCI, ~100 mil internações). O 
 ## 📫 Contato
 
 [LinkedIn](https://www.linkedin.com/in/olucasmnzs) · lucca-menezes@hotmail.com
-
+[Portfolio](https://lucas-menezes.netlify.app/) 
 ---
 
 <!--
