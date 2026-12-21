@@ -1,0 +1,39 @@
+# Gera os gráficos do README (linguagens e calendário 3D) com lowlighter/metrics.
+# Precisa do secret METRICS_TOKEN: um token pessoal (classic) do GitHub, sem escopos marcados.
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia, 03:00 em Brasília
+  workflow_dispatch: # permite rodar na mão pela aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Linguagens (mais usadas e usadas recentemente)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          config_timezone: America/Sao_Paulo
+          commits_authoring: lucasmnzs, lucca-menezes@hotmail.com, 52305361+lucasmnzs@users.noreply.github.com
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_sections: most-used, recently-used
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+
+      - name: Calendário de contribuições 3D
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/isocalendar.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          config_timezone: America/Sao_Paulo
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
