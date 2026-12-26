@@ -12,7 +12,22 @@ Comecei em estágio de TI/PMO e processos e atuo com Dados desde 2020. Hoje, na 
 - Automação de relatórios em Streamlit, com economia estimada de cerca de 50 horas de trabalho manual por mês
 - Machine learning de ponta a ponta: do notebook à API em produção
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
+
+### [Leitor de editais com citação](https://github.com/lucasmnzs/leitor-de-editais) (RAG)
+
+<p>
+  <a href="https://rag-project-edital-reader.streamlit.app/"><img src="https://img.shields.io/badge/App-abrir-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Abrir o aplicativo" /></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers%20AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers AI" />
+</p>
+
+Aplicativo que responde perguntas sobre editais públicos de licitação e mostra a página e a frase de onde tirou a resposta.
+
+- **Roteamento por regras**: valor e datas saem de uma tabela, sem IA; regras e exigências passam pelo **RAG**
+- **Conferência por código** dos números e dos trechos citados
+- Prova com **100 perguntas e gabarito**: 39 de 49 respostas de texto certas e completas nas perguntas de ajuste; o teste final ainda não rodou
+- Duas versões, com custo zero: **online** (Gemma 4) e **no computador** (Qwen3, pelo Ollama)
 
 ### [Previsão de reinternação hospitalar em 30 dias](https://github.com/lucasmnzs/Projeto-final-MBA) (projeto final do MBA)
 
