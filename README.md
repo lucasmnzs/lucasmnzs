@@ -14,6 +14,22 @@ Comecei em estágio de TI/PMO e processos e atuo com Dados desde 2020. Hoje, na 
 
 ## 🚀 Projetos em destaque
 
+### [Equipe de agentes de IA para atendimento](https://github.com/lucasmnzs/Estruturacao-de-Agentes-LangChain-LangGraph) (LangGraph)
+
+<p>
+  <a href="https://estruturacao-de-agentes-langchain-langgraph.lucca-menezes.workers.dev/"><img src="https://img.shields.io/badge/Jogo-jogar-8A2BE2?style=for-the-badge" alt="Abrir o jogo" /></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+</p>
+
+Cinco agentes de IA atendem as reclamações de uma loja fictícia, com 21 regras. No jogo, você decide os mesmos casos e vê se acerta mais que eles.
+
+- **Dois gestores e três executores**, organizados com **LangGraph**; os casos difíceis vão para uma pessoa
+- **Conferência por código** dos prazos e dos valores
+- Prova com **135 casos novos**: a equipe acertou 115, contra 56 de um agente só com o mesmo modelo (Qwen3 4B, no computador)
+- Desafio **"Tente enganar a equipe"**: você escreve a reclamação e os agentes respondem ao vivo na nuvem (Gemma 4, com acerto ainda não medido)
+
 ### [Leitor de editais com citação](https://github.com/lucasmnzs/leitor-de-editais) (RAG)
 
 <p>
