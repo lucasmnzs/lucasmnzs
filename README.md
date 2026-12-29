@@ -14,7 +14,7 @@ Comecei em estágio de TI/PMO e processos e atuo com Dados desde 2020. Hoje, na 
 
 ## 🚀 Projetos em destaque
 
-### [Equipe de agentes de IA para atendimento](https://github.com/lucasmnzs/Estruturacao-de-Agentes-LangChain-LangGraph) (LangGraph)
+### [Equipe de agentes de IA para atendimento](https://github.com/lucasmnzs/Estruturacao-de-Agentes-LangChain-LangGraph) (LangGraph e IA local)
 
 <p>
   <a href="https://estruturacao-de-agentes-langchain-langgraph.lucca-menezes.workers.dev/"><img src="https://img.shields.io/badge/Jogo-jogar-8A2BE2?style=for-the-badge" alt="Abrir o jogo" /></a>
@@ -45,7 +45,7 @@ Aplicativo que responde perguntas sobre editais públicos de licitação e mostr
 - Prova com **100 perguntas e gabarito**: 39 de 49 respostas de texto certas e completas nas perguntas de ajuste; o teste final ainda não rodou
 - Duas versões, com custo zero: **online** (Gemma 4) e **no computador** (Qwen3, pelo Ollama)
 
-### [Previsão de reinternação hospitalar em 30 dias](https://github.com/lucasmnzs/Projeto-final-MBA) (projeto final do MBA)
+### [Previsão de reinternação hospitalar em 30 dias](https://github.com/lucasmnzs/Projeto-final-MBA) (LightGBM)
 
 <p>
   <a href="https://github.com/lucasmnzs/Projeto-final-MBA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lucasmnzs&repo=Projeto-final-MBA&theme=transparent&hide_border=true" alt="Repositório Projeto-final-MBA" /></a>
@@ -57,7 +57,7 @@ Aplicativo que responde perguntas sobre editais públicos de licitação e mostr
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
 </p>
 
-Estudo acadêmico com base histórica pública (UCI, ~100 mil internações). O modelo estima, no momento da alta, o risco de reinternação de pacientes diabéticos, para priorizar o acompanhamento pós-alta.
+Projeto final do MBA, um estudo acadêmico com base histórica pública (UCI, ~100 mil internações). O modelo estima, no momento da alta, o risco de reinternação de pacientes diabéticos, para priorizar o acompanhamento pós-alta.
 
 - **LightGBM** otimizado com **Optuna**, com validação agrupada por paciente
 - Explicação das previsões com **SHAP** e auditoria de viés por sexo, idade e raça
