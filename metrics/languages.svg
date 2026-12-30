@@ -4,12 +4,12 @@
 <rect width="720" height="238" rx="14" fill="url(#f)"/>
 <text class="t" x="32" y="50">Linguagens do meu código</text>
 <g clip-path="url(#b)">
-<rect x="32.00" y="78" width="432.50" height="16" fill="#4B9CD9"/>
-<rect x="464.00" y="78" width="88.06" height="16" fill="#F0653A"/>
-<rect x="551.57" y="78" width="80.79" height="16" fill="#F7DF1E"/>
-<rect x="631.86" y="78" width="27.45" height="16" fill="#A97BE0"/>
-<rect x="658.81" y="78" width="22.72" height="16" fill="#6FA8FF"/>
-<rect x="681.03" y="78" width="7.47" height="16" fill="#8FA3AD"/>
+<rect x="32.00" y="78" width="432.80" height="16" fill="#4B9CD9"/>
+<rect x="464.30" y="78" width="88.23" height="16" fill="#F0653A"/>
+<rect x="552.03" y="78" width="80.49" height="16" fill="#F7DF1E"/>
+<rect x="632.02" y="78" width="27.14" height="16" fill="#A97BE0"/>
+<rect x="658.66" y="78" width="22.84" height="16" fill="#6FA8FF"/>
+<rect x="681.00" y="78" width="7.50" height="16" fill="#8FA3AD"/>
 </g>
 <circle cx="38" cy="129" r="6" fill="#4B9CD9"/><text class="n" x="54" y="134">Python</text><text class="p" x="160" y="134">66%</text>
 <circle cx="257" cy="129" r="6" fill="#F0653A"/><text class="n" x="273" y="134">HTML</text><text class="p" x="379" y="134">13%</text>
