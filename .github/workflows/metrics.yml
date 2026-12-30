@@ -1,5 +1,6 @@
-# Gera os gráficos do README (linguagens e calendário 3D) com lowlighter/metrics.
-# Precisa do secret METRICS_TOKEN: um token pessoal (classic) do GitHub, sem escopos marcados.
+# Gera os gráficos do README: o calendário 3D, com lowlighter/metrics, e as linguagens,
+# com .github/scripts/linguagens.py, que conta só o código próprio.
+# O calendário precisa do secret METRICS_TOKEN: um token pessoal (classic) do GitHub, sem escopos marcados.
 name: Metrics
 
 on:
@@ -14,23 +15,6 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
-      - name: Linguagens (mais usadas e usadas recentemente)
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
-          config_timezone: America/Sao_Paulo
-          commits_authoring: lucasmnzs, lucca-menezes@hotmail.com, 52305361+lucasmnzs@users.noreply.github.com
-          plugin_languages: yes
-          plugin_languages_indepth: yes
-          plugin_languages_sections: most-used  # , recently-used
-          plugin_languages_details: percentage
-          plugin_languages_limit: 8
-          plugin_languages_categories: markup, programming, prose # prose inclui o R Markdown (.Rmd)
-          plugin_languages_ignored: jupyter notebook, markdown # notebooks inflam o tamanho com as saídas
-          plugin_languages_aliases: rmarkdown:R
-
       - name: Calendário de contribuições 3D
         uses: lowlighter/metrics@latest
         with:
@@ -40,3 +24,25 @@ jobs:
           config_timezone: America/Sao_Paulo
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
+
+  linguagens:
+    needs: metrics # um de cada vez, para os dois não gravarem na main ao mesmo tempo
+    if: ${{ !cancelled() }} # se o calendário falhar, as linguagens são atualizadas mesmo assim
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Gráfico de linguagens
+        run: python3 .github/scripts/linguagens.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Grava se mudou
+        run: |
+          git add metrics/languages.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza o gráfico de linguagens"
+          git push

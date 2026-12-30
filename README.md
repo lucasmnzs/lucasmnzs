@@ -178,7 +178,7 @@ Skills ensinam uma IA a seguir um método. Estas são as que eu criei, abertas e
 ## 📈 Atividade no GitHub
 
 <p align="center">
-  <img src="metrics/languages.svg" alt="Linguagens mais usadas e usadas recentemente" /><br>
+  <img src="metrics/languages.svg" alt="Linguagens do meu código nos repositórios públicos" /><br>
   <img src="metrics/isocalendar.svg" alt="Calendário de contribuições em 3D" />
 </p>
 
