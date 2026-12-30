@@ -31,7 +31,7 @@ CORES = {
     "CSS": "#A97BE0", "SQL": "#2EC4A6", "Shell": "#89E051", "PowerShell": "#8AA4D6", "Outras": "#8FA3AD",
 }
 # Pastas que não são código próprio, em qualquer repositório
-PASTAS_FORA = {".git", ".claude", "vendor", "node_modules", "dist", "build", ".venv", "ort", "evals"}
+PASTAS_FORA = {".git", ".claude", "vendor", "terceiros", "node_modules", "dist", "build", ".venv", "ort", "evals"}
 # Arquivos escritos por programa: repositório/caminho
 GERADOS = {
     "Estruturacao-de-Agentes-LangChain-LangGraph/loja-animada.html",

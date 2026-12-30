@@ -33,7 +33,25 @@ Cinco agentes de IA atendem as reclamações de uma loja fictícia, com 21 regra
 - Prova com **135 casos novos**: a equipe acertou 115, contra 56 de um agente só com o mesmo modelo (Qwen3 4B, no computador)
 - Desafio **"Tente enganar a equipe"**: você escreve a reclamação e os agentes respondem ao vivo na nuvem (Gemma 4, com acerto ainda não medido)
 
-### [Que raça é essa?](https://github.com/lucasmnzs/que-raca-e-essa) (Redes Neurais)
+### [Ensine sua mão: um violão no ar](https://github.com/lucasmnzs/knn-air-guitar) (KNN)
+
+<p>
+  <a href="https://knn-air-guitar.lucca-menezes.workers.dev/"><img src="https://img.shields.io/badge/Site-tocar%20viol%C3%A3o-8A2BE2?style=for-the-badge" alt="Tocar violão no site" /></a>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/KNN-feito%20do%20zero-BF3118?style=for-the-badge" alt="KNN feito do zero" />
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+</p>
+
+Toque violão no ar pela webcam: você inventa uma posição de mão para cada acorde, e o programa aprende na hora.
+
+- **KNN escrito do zero**: os 5 exemplos mais parecidos votam no acorde; sem um parecido ou sem maioria, ele responde "não reconheci"
+- **Uma mão faz o acorde, a outra toca as cordas**; uma rede pronta do Google (MediaPipe) acha 21 pontos em cada mão
+- **Som calculado por fórmula**, sem gravação: 24 acordes, maiores e menores
+- **Roda dentro do navegador**: a imagem da câmera não sai do aparelho e o custo é zero
+- Limite conhecido: a taxa de acerto ainda não foi medida
+
+### [Que raça é essa?](https://github.com/lucasmnzs/cnn-pet-breed-detector) (Redes Neurais)
 
 <p>
   <a href="https://que-raca-e-essa.lucca-menezes.workers.dev/"><img src="https://img.shields.io/badge/Site-testar%20com%20uma%20foto-8A2BE2?style=for-the-badge" alt="Testar com uma foto" /></a>
@@ -133,6 +151,7 @@ Skills ensinam uma IA a seguir um método. Estas são as que eu criei, abertas e
   <img src="https://img.shields.io/badge/Optuna-1D5FA6?style=for-the-badge&logo=optuna&logoColor=white" alt="Optuna" />
   <img src="https://img.shields.io/badge/SHAP-FF0051?style=for-the-badge" alt="SHAP" />
   <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
